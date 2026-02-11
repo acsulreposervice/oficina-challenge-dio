@@ -8,7 +8,7 @@ select * from itenspedidos;
 select * from categoriaservico;
 
 select 
-	it.quantidade,
+    it.quantidade,
     cs.descricao
 from
 	servicos as s,
